@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>School Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0; 
+            padding: 0; 
+            background: #f4f4f9;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #34495e;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #1abc9c;
+        }
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            margin-top: 20px;
+            box-shadow: 0 0 10px #ccc;
+            border-radius: 5px;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+        /* Simple table styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #1abc9c;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ABC School Management System</h1>
+    </header>
+    <nav>
+        <a href="#students">Students</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#classes">Classes</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <section id="students">
+            <h2>Students</h2>
+            <p>Manage student information such as name, age, class, and roll number.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Name</th>
+                        <th>Class</th>
+                        <th>Age</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>John Doe</td>
+                        <td>10th Grade</td>
+                        <td>15</td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td>Jane Smith</td>
+                        <td>9th Grade</td>
+                        <td>14</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="teachers">
+            <h2>Teachers</h2>
+            <p>Information about school teachers including subject specialization.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Teacher ID</th>
+                        <th>Name</th>
+                        <th>Subject</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>T01</td>
+                        <td>Mr. Alan Walker</td>
+                        <td>Mathematics</td>
+                    </tr>
+                    <tr>
+                        <td>T02</td>
+                        <td>Ms. Mary Jane</td>
+                        <td>English</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="classes">
+            <h2>Classes</h2>
+            <p>Class schedule and subjects offered.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Class</th>
+                        <th>Subjects</th>
+                        <th>Timings</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>10th Grade</td>
+                        <td>Math, Science, English</td>
+                        <td>9 AM - 3 PM</td>
+                    </tr>
+                    <tr>
+                        <td>9th Grade</td>
+                        <td>Math, History, English</td>
+                        <td>9 AM - 3 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>For inquiries, please email us at <a href="mailto:contact@abcschool.com">contact@abcschool.com</a> or call us at (123) 456-7890.</p>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2025 ABC School. All rights reserved.
+    </footer>
+</body>
+</html>
